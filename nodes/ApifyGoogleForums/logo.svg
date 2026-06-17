@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <!-- badge -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0F766E"/>
+  <!-- back bubble -->
+  <path d="M22 16 h26 a4 4 0 0 1 4 4 v14 a4 4 0 0 1 -4 4 H40 l-6 6 v-6 H22 a4 4 0 0 1 -4 -4 V20 a4 4 0 0 1 4 -4 Z" fill="#5EEAD4"/>
+  <!-- front bubble -->
+  <path d="M16 26 h22 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 H26 l-6 6 v-6 h-4 a4 4 0 0 1 -4 -4 V30 a4 4 0 0 1 4 -4 Z" fill="#CCFBF1"/>
+  <!-- dots -->
+  <g fill="#0F766E">
+    <circle cx="22" cy="36" r="2"/>
+    <circle cx="28" cy="36" r="2"/>
+    <circle cx="34" cy="36" r="2"/>
+  </g>
+</svg>
